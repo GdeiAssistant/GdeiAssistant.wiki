@@ -25,7 +25,6 @@ Welcome to the GdeiAssistant wiki!
 
 - [支付宝API](https://github.com/SweetRadish/GdeiAssistant/wiki/支付宝API)
 - [微信API](https://github.com/SweetRadish/GdeiAssistant/wiki/微信API)
-- [易班API](https://github.com/SweetRadish/GdeiAssistant/wiki/易班API)
 
 ### 账号管理
 
