@@ -4,38 +4,38 @@ Welcome to the GdeiAssistant wiki!
 
 ### 教务查询
 
-- [课程成绩查询](https://github.com/SweetRadish/GdeiAssistant/wiki/grade)
-- [学期课表查询](https://github.com/SweetRadish/GdeiAssistant/wiki/schedule)
-- [四六级查询](https://github.com/SweetRadish/GdeiAssistant/wiki/cet)
-- [图书查询](https://github.com/SweetRadish/GdeiAssistant/wiki/book)
-- [馆藏查询](https://github.com/SweetRadish/GdeiAssistant/wiki/collection)
-- [校园卡查询](https://github.com/SweetRadish/GdeiAssistant/wiki/card)
-- [校园卡充值](https://github.com/SweetRadish/GdeiAssistant/wiki/charge)
-- [一键评教](https://github.com/SweetRadish/GdeiAssistant/wiki/evaluate)
-- [考研成绩查询](https://github.com/SweetRadish/GdeiAssistant/wiki/kaoyan)
-- [空课室查询](https://github.com/SweetRadish/GdeiAssistant/wiki/spareroom)
+- [课程成绩查询](https://github.com/SweetRadish/GdeiAssistant/wiki/课程成绩查询)
+- [学期课表查询](https://github.com/SweetRadish/GdeiAssistant/wiki/学期课表查询)
+- [四六级查询](https://github.com/SweetRadish/GdeiAssistant/wiki/四六级查询)
+- [图书查询](https://github.com/SweetRadish/GdeiAssistant/wiki/图书查询)
+- [馆藏查询](https://github.com/SweetRadish/GdeiAssistant/wiki/馆藏查询)
+- [校园卡查询](https://github.com/SweetRadish/GdeiAssistant/wiki/校园卡查询)
+- [校园卡充值](https://github.com/SweetRadish/GdeiAssistant/wiki/校园卡充值)
+- [一键评教](https://github.com/SweetRadish/GdeiAssistant/wiki/一键评教)
+- [考研成绩查询](https://github.com/SweetRadish/GdeiAssistant/wiki/考研成绩查询)
+- [空课室查询](https://github.com/SweetRadish/GdeiAssistant/wiki/空课室查询)
 
 ### 数据查询
 
-- [黄页查询](https://github.com/SweetRadish/GdeiAssistant/wiki/yellowpage)
-- [电费查询](https://github.com/SweetRadish/GdeiAssistant/wiki/electricfees)
-- [新闻通知](https://github.com/SweetRadish/GdeiAssistant/wiki/new)
+- [黄页查询](https://github.com/SweetRadish/GdeiAssistant/wiki/黄页查询)
+- [电费查询](https://github.com/SweetRadish/GdeiAssistant/wiki/电费查询)
+- [新闻通知](https://github.com/SweetRadish/GdeiAssistant/wiki/新闻通知)
 
 ### 第三方接入
 
-- [支付宝API](https://github.com/SweetRadish/GdeiAssistant/wiki/alipay)
-- [微信API](https://github.com/SweetRadish/GdeiAssistant/wiki/wechat)
-- [易班API](https://github.com/SweetRadish/GdeiAssistant/wiki/yiban)
+- [支付宝API](https://github.com/SweetRadish/GdeiAssistant/wiki/支付宝API)
+- [微信API](https://github.com/SweetRadish/GdeiAssistant/wiki/微信API)
+- [易班API](https://github.com/SweetRadish/GdeiAssistant/wiki/易班API)
 
 ### 账号管理
 
-- [用户登录](https://github.com/SweetRadish/GdeiAssistant/wiki/userlogin)
-- [用户资料](https://github.com/SweetRadish/GdeiAssistant/wiki/profile)
-- [用户权限](https://github.com/SweetRadish/GdeiAssistant/wiki/access)
-- [实名认证](https://github.com/SweetRadish/GdeiAssistant/wiki/authentication)
-- [隐私配置](https://github.com/SweetRadish/GdeiAssistant/wiki/privacy)
-- [账号注销](https://github.com/SweetRadish/GdeiAssistant/wiki/close)
+- [用户登录](https://github.com/SweetRadish/GdeiAssistant/wiki/用户登录)
+- [用户资料](https://github.com/SweetRadish/GdeiAssistant/wiki/用户资料)
+- [用户权限](https://github.com/SweetRadish/GdeiAssistant/wiki/用户权限)
+- [实名认证](https://github.com/SweetRadish/GdeiAssistant/wiki/实名认证)
+- [隐私配置](https://github.com/SweetRadish/GdeiAssistant/wiki/隐私配置)
+- [账号注销](https://github.com/SweetRadish/GdeiAssistant/wiki/账号注销)
 
 ### 配置信息
 
-- [客户端信息](https://github.com/SweetRadish/GdeiAssistant/wiki/client)
+- [客户端信息](https://github.com/SweetRadish/GdeiAssistant/wiki/客户端信息)
