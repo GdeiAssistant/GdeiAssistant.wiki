@@ -11,6 +11,7 @@ Welcome to the GdeiAssistant wiki!
 - [馆藏查询](https://github.com/SweetRadish/GdeiAssistant/wiki/馆藏查询)
 - [校园卡查询](https://github.com/SweetRadish/GdeiAssistant/wiki/校园卡查询)
 - [校园卡充值](https://github.com/SweetRadish/GdeiAssistant/wiki/校园卡充值)
+- [校园卡挂失](https://github.com/SweetRadish/GdeiAssistant/wiki/校园卡挂失)
 - [一键评教](https://github.com/SweetRadish/GdeiAssistant/wiki/一键评教)
 - [考研成绩查询](https://github.com/SweetRadish/GdeiAssistant/wiki/考研成绩查询)
 - [空课室查询](https://github.com/SweetRadish/GdeiAssistant/wiki/空课室查询)
