@@ -12,19 +12,19 @@
 
 - Web 前端默认使用 `VITE_APP_BASE_API=/api`。
 - 因此前端调用 `request.get('/grade')` 时，实际请求路径是 `/api/grade`。
-- 少数历史路径不以 `/api` 开头，例如 `/alipay/app/userid`、`/qq/app/userid`，但当前代码里这两组控制器都没有启用，不能视为现网可用接口。
+- 少数历史路径不以 `/api` 开头，例如 `/alipay/app/userid`、`/qq/app/userid`；当前版本未注册对应路由。
 
 ### 鉴权
 
 - 当前项目是无状态 JWT 鉴权。
 - 除白名单外，`/api/**` 默认都需要登录。
-- 推荐请求头：
+- 标准请求头：
 
 ```http
 Authorization: Bearer <jwt>
 ```
 
-- 兼容旧客户端时，也支持：
+- 兼容请求头：
 
 ```http
 token: <jwt>
@@ -65,13 +65,13 @@ token: <jwt>
 
 ### 常见请求格式
 
-- `application/json`：当前 Web 前端主用格式。
+- `application/json`：Web 前端标准请求格式。
 - `multipart/form-data`：头像、图片、语音上传等。
 - `application/x-www-form-urlencoded` 或 query/form 参数：兼容旧客户端的接口仍大量存在。
 
 ## 兼容与废弃说明
 
-- 以下路径仍保留，主要用于兼容旧客户端，不建议新接入继续使用：
+- 以下路径为兼容接口，新接入不建议使用：
   - `/api/gradeQuery`
   - `/api/grade/query`
   - `/api/refreshgrade`

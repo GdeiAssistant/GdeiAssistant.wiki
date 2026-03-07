@@ -1,8 +1,8 @@
 # GdeiAssistant Wiki
 
-本 wiki 已按当前 `master` 分支的后端 controller 与前端实际调用方式重写。旧版文档里的 `/rest/*`、`/api/cardquery`、`/api/sparequery` 等路径已经不再适用，请以这里的说明为准。
+文档基于当前 `master` 分支 controller 实现与前端调用方式整理。`/rest/*`、`/api/cardquery`、`/api/sparequery` 等历史路径已下线。
 
-## 先读这个
+## 核心索引
 
 - [[API总览]]
 - [[用户登录]]
