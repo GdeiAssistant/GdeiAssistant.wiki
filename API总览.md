@@ -3,7 +3,6 @@
 ## 更新基线
 
 - 本 wiki 依据当前仓库 `master` 分支的 controller 实现整理。
-- 旧版 wiki 中大量 `/rest/*` 路径已经移除，不再对外提供。
 - 文档更新时间基于本次重写：2026-03-07。
 
 ## 基础约定
@@ -12,8 +11,6 @@
 
 - Web 前端默认使用 `VITE_APP_BASE_API=/api`。
 - 因此前端调用 `request.get('/grade')` 时，实际请求路径是 `/api/grade`。
-- 少数历史路径不以 `/api` 开头，例如 `/alipay/app/userid`、`/qq/app/userid`；当前版本未注册对应路由。
-
 ### 鉴权
 
 - 当前项目是无状态 JWT 鉴权。
@@ -69,7 +66,7 @@ token: <jwt>
 - `multipart/form-data`：头像、图片、语音上传等。
 - `application/x-www-form-urlencoded` 或 query/form 参数：兼容旧客户端的接口仍大量存在。
 
-## 兼容与废弃说明
+## 兼容接口
 
 - 以下路径为兼容接口，新接入不建议使用：
   - `/api/gradeQuery`
@@ -87,15 +84,6 @@ token: <jwt>
   - `/api/profile` `POST`
   - `/api/profile/avatar`
   - `/api/profile/nickname`
-
-- 以下旧文档路径已经失效：
-  - `/rest/*`
-  - `/api/cardquery`
-  - `/api/cardinfoquery`
-  - `/api/sparequery`
-  - `/api/evaluate`
-
-- 支付宝和 QQ 的 app user id 接口源代码仍在仓库里，但控制器没有启用；当前后端不会注册这些路由。
 
 ## 页面索引
 

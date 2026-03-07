@@ -1,6 +1,6 @@
 # GdeiAssistant Wiki
 
-文档基于当前 `master` 分支 controller 实现与前端调用方式整理。`/rest/*`、`/api/cardquery`、`/api/sparequery` 等历史路径已下线。
+文档基于当前 `master` 分支 controller 实现与前端调用方式整理。
 
 ## 核心索引
 
@@ -37,7 +37,6 @@
 
 - [[新闻通知]]
 - [[微信API]]
-- [[支付宝API]]
 
 ## 其他接口
 
