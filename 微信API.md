@@ -1,38 +1,21 @@
 # 微信API
 
-微信相关接口见下。按当前拦截器实现，这组接口仍受 `/api/**` 统一鉴权约束。
+当前 `master` 分支中，旧的微信核心接口已经移除，本页仅保留历史说明，避免旧客户端或旧文档继续引用不存在的路径。
 
-## GET /api/wechat/account/list
+## 当前状态
 
-- 用途：获取校园公众号列表。
-- 返回：`WechatAccount[]`
-- 常见字段：
-  - `index`
-  - `id`
-  - `biz`
-  - `name`
-  - `description`
-  - `avatar`
-  - `article`
+- `core/wechat` 相关 controller 已不在当前代码树中。
+- 下面这些历史路径在当前 `master` 均不存在：
+  - `GET /api/wechat/account/list`
+  - `POST /api/wechat/app/userid`
+  - `POST /api/wechat/userattach`
+- 如客户端仍调用这些路径，应同步下线或迁移。
 
-## POST /api/wechat/app/userid
+## 历史背景
 
-- 用途：根据微信小程序登录 `code` 换取用户标识。
-- 参数：form 参数 `code`
-- 返回：`WechatUserVO`
-
-## POST /api/wechat/userattach
-
-- 用途：绑定校园账号与微信用户。
-- 参数：form 参数 `username`、`password`
-- 前置条件：
-  - 请求作用域中存在 `wechatUserID` attribute。
-  - 常规 Web 直接调用通常不满足此前置条件。
-
-## 工程备注
-
-- 控制器注释中存在“公开只读”描述；按当前 `ApiAuthInterceptor` 实现，`/api/wechat/**` 运行态仍属于 JWT 保护范围。
-- 如需开放未登录调用，应将 `/api/wechat` 纳入鉴权白名单。
+- 旧 wiki 中这页曾记录公众号与微信绑定接口。
+- 这些能力已不再属于当前后端公开 API 能力的一部分。
+- 若后续重新引入微信能力，建议新开独立页面，按新 controller 与鉴权策略重写，而不是继续沿用本页内容。
 
 ## 相关页面
 
