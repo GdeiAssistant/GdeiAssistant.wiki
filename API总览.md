@@ -3,7 +3,7 @@
 ## 更新基线
 
 - 本 wiki 依据当前仓库 `master` 分支的 controller 实现整理。
-- 文档更新时间：2026-03-20。
+- 文档更新时间：2026-03-25。
 
 ## 基础约定
 
@@ -84,6 +84,11 @@ token: <jwt>
   - `/api/profile` `POST`
   - `/api/profile/avatar`
   - `/api/profile/nickname`
+
+## 已废弃接口
+
+- 以下路径已彻底移除，不再可用：
+  - `/api/kaoyan/query` → 已重命名为 `/api/graduate-exam/query`（2026-03）
 
 ## 页面索引
 
