@@ -1,53 +1,21 @@
 # GdeiAssistant Wiki
 
-文档基于当前 `master` 分支 controller 实现与前端调用方式整理。
+本 Wiki 只保留跨端接口约定。逐接口定义以仓库中的 OpenAPI 契约和接口约定为准，不再按功能维护重复页面。
 
-## 核心索引
+## 接口
 
 - [[API总览]]
-- [[用户登录]]
-- [[用户权限]]
-- [[客户端信息]]
+- [OpenAPI 契约](https://github.com/gdeiassistant/gdeiassistant/blob/master/docs/openapi.yaml)
+- [接口约定](https://github.com/gdeiassistant/gdeiassistant/blob/master/docs/api-conventions.md)
 
-## 账号与资料
+## 客户端
 
-- [[用户资料]]
-- [[隐私配置]]
-- [[实名认证]]
-- [[账号绑定]]
-- [[账号注销]]
-
-## 教务与校园
-
-- [[课程成绩查询]]
-- [[学期课表查询]]
-- [[校园卡查询]]
-- [[校园卡挂失]]
-- [[校园卡充值]]
-- [[图书查询]]
-- [[馆藏查询]]
-- [[四六级查询]]
-- [[考研成绩查询]]
-- [[空课室查询]]
-- [[电费查询]]
-- [[黄页查询]]
-- [[一键评教]]
-
-## 资讯与生态
-
-- [[新闻通知]]
-- [[交互消息]]
-
-## 功能特性
-
-- [[国际化]]
-- [[数据导出]]
+- [Android](https://github.com/GdeiAssistant/GdeiAssistant-Android)
+- [iOS](https://github.com/GdeiAssistant/GdeiAssistant-iOS)
+- [微信小程序](https://github.com/GdeiAssistant/GdeiAssistant-WechatApp)
+- [Web 演示](https://gdeiassistant.pages.dev)
+- [后端健康检查](https://gdeiassistant.azurewebsites.net/actuator/health)
 
 ## 历史说明
 
-- [[微信API]]
-
-## 其他接口
-
-- [[系统工具接口]]
-- [[社区功能接口]]
+旧版按功能拆分的接口页面已移除。删除的页面仍可在 Wiki 页面历史中查看；当前接口以 OpenAPI 契约和接口约定为准。
