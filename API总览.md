@@ -26,7 +26,6 @@
 
 ```json
 {
-  "code": 200,
   "success": true,
   "message": "success"
 }
@@ -36,13 +35,13 @@
 
 ```json
 {
-  "code": 200,
   "success": true,
   "message": "success",
   "data": {}
 }
 ```
 
+- 成功判据是 `success=true`。`code` 是历史字段，部分接口构造 `JsonResult(true)` 时为空，不要要求 `code=200`。
 - 失败时 `success=false`，`message` 是可展示文本，`errorCode` 是稳定机器码。
 - 头像、图片等二进制响应直接返回字节流，不使用信封。
 
@@ -66,6 +65,7 @@
 
 - 路径段使用小写 kebab-case，例如 `/api/campus-credential`、`/api/graduate-exam`。
 - 资源使用复数名词；单个资源使用 `/{id}`，不要新增 `/资源/id/{id}` 形式。
+- 旧路径 `/资源/id/{id}` 仍作为别名保留一个发布周期，OpenAPI 标记为 `deprecated`；新客户端只使用 `/资源/{id}`。
 - 读操作使用 GET，创建使用 POST，全量替换使用 PUT，局部更新使用 PATCH，删除使用 DELETE。
 - 非 CRUD 动作可以使用子资源或动作段，例如 `/conversations/{id}/read`、`/card/lost`。
 - JSON 字段使用 lowerCamelCase。
